@@ -25,7 +25,7 @@ class FlightApplicationGenerator:
         print("       ГЕНЕРАТОР ЗАЯВКИ НА ПЕРЕЛЕТ ВОЗДУШНОГО СУДНА")
         print("=" * 60)
         print()
-        print('               FPLKursant 2025.12.1 by KHRAMOV D.S., BUNAKOV D.A., ZALESOV E.A.')
+        print('               FPLKursant 2025.12.1 by KHRAMOV D.S.')
 
 
     def input_aircraft_info(self):
@@ -116,3 +116,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
